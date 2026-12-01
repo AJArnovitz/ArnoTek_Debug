@@ -84,7 +84,6 @@
         #define ArnoTek_DebugDelay(x) delay(x)
 
         #if ArnoTek_DEBUG_Terse == 1
-            #define ArnoTek_DebugInit_Terse(x) Serial.begin(x)
             #define ArnoTek_Debug_Terse(x) Serial.print(x)
             #define ArnoTek_Debug2_Terse(x, y) Serial.print(x, y)
             #define ArnoTek_DebugLn_Terse(x) Serial.println(x)
@@ -94,7 +93,6 @@
         #endif
 
         #if ArnoTek_DEBUG_Verbose == 1
-            #define ArnoTek_DebugInit_Verbose(x) Serial.begin(x)
             #define ArnoTek_Debug_Verbose(x) Serial.print(x)
             #define ArnoTek_Debug2_Verbose(x, y) Serial.print(x, y)
             #define ArnoTek_DebugLn_Verbose(x) Serial.println(x)
@@ -113,7 +111,6 @@
     #endif
 
     #if ArnoTek_DEBUG != 1 ||  ArnoTek_DEBUG_Terse != 1
-        #define ArnoTek_DebugInit_Terse(x)
         #define ArnoTek_Debug_Terse(x) 
         #define ArnoTek_Debug2_Terse(x, y)
         #define ArnoTek_DebugLn_Terse(x) 
@@ -124,7 +121,6 @@
 
     
     #if ArnoTek_DEBUG != 1 ||  ArnoTek_DEBUG_Verbose != 1
-        #define ArnoTek_DebugInit_Verbose(x)
         #define ArnoTek_Debug_Verbose(x) 
         #define ArnoTek_Debug2_Verbose(x, y)
         #define ArnoTek_DebugLn_Verbose(x) 
